@@ -1,0 +1,8 @@
+C:\Users\catin\source\repos\windows-applications\seminar2_paw\seminar2_paw\bin\Debug\seminar2_paw.exe.config
+C:\Users\catin\source\repos\windows-applications\seminar2_paw\seminar2_paw\bin\Debug\seminar2_paw.exe
+C:\Users\catin\source\repos\windows-applications\seminar2_paw\seminar2_paw\bin\Debug\seminar2_paw.pdb
+C:\Users\catin\source\repos\windows-applications\seminar2_paw\seminar2_paw\obj\Debug\seminar2_paw.csproj.AssemblyReference.cache
+C:\Users\catin\source\repos\windows-applications\seminar2_paw\seminar2_paw\obj\Debug\seminar2_paw.csproj.CoreCompileInputs.cache
+C:\Users\catin\source\repos\windows-applications\seminar2_paw\seminar2_paw\obj\Debug\seminar2_paw.exe
+C:\Users\catin\source\repos\windows-applications\seminar2_paw\seminar2_paw\obj\Debug\seminar2_paw.pdb
+C:\Users\catin\source\repos\windows-applications\seminar2_paw\seminar2_paw\obj\Debug\seminar2_paw.exe.config
