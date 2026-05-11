@@ -1,0 +1,12 @@
+C:\Users\catin\source\repos\windows-applications\recap-dgv-sem5\recap-dgv-sem5\bin\Debug\recap-dgv-sem5.exe.config
+C:\Users\catin\source\repos\windows-applications\recap-dgv-sem5\recap-dgv-sem5\bin\Debug\recap-dgv-sem5.exe
+C:\Users\catin\source\repos\windows-applications\recap-dgv-sem5\recap-dgv-sem5\bin\Debug\recap-dgv-sem5.pdb
+C:\Users\catin\source\repos\windows-applications\recap-dgv-sem5\recap-dgv-sem5\obj\Debug\recap-dgv-sem5.csproj.AssemblyReference.cache
+C:\Users\catin\source\repos\windows-applications\recap-dgv-sem5\recap-dgv-sem5\obj\Debug\recap_dgv_sem5.Form1.resources
+C:\Users\catin\source\repos\windows-applications\recap-dgv-sem5\recap-dgv-sem5\obj\Debug\recap_dgv_sem5.FormAngajat.resources
+C:\Users\catin\source\repos\windows-applications\recap-dgv-sem5\recap-dgv-sem5\obj\Debug\recap_dgv_sem5.Properties.Resources.resources
+C:\Users\catin\source\repos\windows-applications\recap-dgv-sem5\recap-dgv-sem5\obj\Debug\recap-dgv-sem5.csproj.GenerateResource.cache
+C:\Users\catin\source\repos\windows-applications\recap-dgv-sem5\recap-dgv-sem5\obj\Debug\recap-dgv-sem5.csproj.CoreCompileInputs.cache
+C:\Users\catin\source\repos\windows-applications\recap-dgv-sem5\recap-dgv-sem5\obj\Debug\recap-dgv-sem5.exe
+C:\Users\catin\source\repos\windows-applications\recap-dgv-sem5\recap-dgv-sem5\obj\Debug\recap-dgv-sem5.pdb
+C:\Users\catin\source\repos\windows-applications\recap-dgv-sem5\recap-dgv-sem5\obj\Debug\recap-dgv-sem5.exe.config

@@ -1,0 +1,8 @@
+C:\Users\catin\source\repos\windows-applications\seminar03\seminar03\bin\Debug\seminar03.exe.config
+C:\Users\catin\source\repos\windows-applications\seminar03\seminar03\bin\Debug\seminar03.exe
+C:\Users\catin\source\repos\windows-applications\seminar03\seminar03\bin\Debug\seminar03.pdb
+C:\Users\catin\source\repos\windows-applications\seminar03\seminar03\obj\Debug\seminar03.csproj.AssemblyReference.cache
+C:\Users\catin\source\repos\windows-applications\seminar03\seminar03\obj\Debug\seminar03.csproj.CoreCompileInputs.cache
+C:\Users\catin\source\repos\windows-applications\seminar03\seminar03\obj\Debug\seminar03.exe
+C:\Users\catin\source\repos\windows-applications\seminar03\seminar03\obj\Debug\seminar03.pdb
+C:\Users\catin\source\repos\windows-applications\seminar03\seminar03\obj\Debug\seminar03.exe.config

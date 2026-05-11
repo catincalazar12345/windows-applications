@@ -1,0 +1,12 @@
+C:\Users\catin\source\repos\windows-applications\seminar10\seminar10\bin\Debug\seminar10.exe.config
+C:\Users\catin\source\repos\windows-applications\seminar10\seminar10\bin\Debug\seminar10.exe
+C:\Users\catin\source\repos\windows-applications\seminar10\seminar10\bin\Debug\seminar10.pdb
+C:\Users\catin\source\repos\windows-applications\seminar10\seminar10\obj\Debug\seminar10.csproj.AssemblyReference.cache
+C:\Users\catin\source\repos\windows-applications\seminar10\seminar10\obj\Debug\seminar10.Form1.resources
+C:\Users\catin\source\repos\windows-applications\seminar10\seminar10\obj\Debug\seminar10.FormIntrare.resources
+C:\Users\catin\source\repos\windows-applications\seminar10\seminar10\obj\Debug\seminar10.Properties.Resources.resources
+C:\Users\catin\source\repos\windows-applications\seminar10\seminar10\obj\Debug\seminar10.csproj.GenerateResource.cache
+C:\Users\catin\source\repos\windows-applications\seminar10\seminar10\obj\Debug\seminar10.csproj.CoreCompileInputs.cache
+C:\Users\catin\source\repos\windows-applications\seminar10\seminar10\obj\Debug\seminar10.exe
+C:\Users\catin\source\repos\windows-applications\seminar10\seminar10\obj\Debug\seminar10.pdb
+C:\Users\catin\source\repos\windows-applications\seminar10\seminar10\obj\Debug\seminar10.exe.config
