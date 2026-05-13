@@ -37,6 +37,50 @@ namespace recap_dgv_sem5
         {
 
         }
-        
+
+        private void btnOk_Click(object sender, EventArgs e)
+        {
+            epAngajati.Clear();
+            bool esteValid = true;
+
+            if (string.IsNullOrEmpty(txtNume.Text))
+            {
+                epAngajati.SetError(txtNume, "Nume obligatoriu.");
+                esteValid = false;
+            }
+            if (string.IsNullOrEmpty(txtPrenume.Text))
+            {
+                epAngajati.SetError(txtPrenume, "Prenume obligatoriu.");
+                esteValid = false;
+            }
+            if(!decimal.TryParse(txtSalariu.Text, out decimal salariu)){
+                epAngajati.SetError(txtSalariu, "Salariul trebuie sa fie un numar valid.");
+                esteValid = false;
+            }
+            else
+            {
+                if (salariu < 0)
+                {
+                    epAngajati.SetError(txtSalariu, "Salariul nu poate fi negativ.");
+                    esteValid = false;
+                }
+            }
+            if (esteValid == false)
+            {
+                return;
+            }
+
+            AngajatRezultat = new Angajat()
+            {
+                Nume = txtNume.Text,
+                Prenume = txtPrenume.Text,
+                Departament = cmbDepartament.SelectedItem.ToString(),
+                Salariu = salariu,
+                DataAngajarii = dtpDataAngajarii.Value,
+                EstePermanent = chkEstePermanent.Checked,
+            };
+            DialogResult = DialogResult.OK;
+                             
+        }
     }
 }

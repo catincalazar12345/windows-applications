@@ -46,5 +46,30 @@ namespace recap_dgv_sem5
                 dgvAngajati.DataSource = bindingListFiltrat;
             }
         }
+
+        private void btnAdauga_Click(object sender, EventArgs e)
+        {
+            using (var formAngajat = new FormAngajat())
+            {
+                if(formAngajat.ShowDialog()== DialogResult.OK)
+                {
+                    angajati.Add(formAngajat.AngajatRezultat); 
+                }
+            }
+        }
+
+        private void btnEditeaza_Click(object sender, EventArgs e)
+        {
+            var index = dgvAngajati.SelectedRows[0].Index;
+            var angajat = angajati[index];
+
+            using (var formAngajat = new FormAngajat(angajat))
+            {
+                if (formAngajat.ShowDialog() == DialogResult.OK)
+                {
+                    angajati[index] = formAngajat.AngajatRezultat;
+                }
+            }
+        }
     }
 }
